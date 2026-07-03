@@ -1,0 +1,2 @@
+# action_recognition-generation
+手势动作面部表情识别与对应的流行的恶搞图及声音生成
